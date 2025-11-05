@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "yravnenie", "yravnenie\yravnenie.csproj", "{06034998-3092-4F7E-AC50-12A9605F2FC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "yravnenie.Tests", "yravnenie.Tests\yravnenie.Tests.csproj", "{7B83B2B4-6B82-4A42-9F1E-1C1C0BFD6C2C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06034998-3092-4F7E-AC50-12A9605F2FC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06034998-3092-4F7E-AC50-12A9605F2FC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06034998-3092-4F7E-AC50-12A9605F2FC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06034998-3092-4F7E-AC50-12A9605F2FC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B83B2B4-6B82-4A42-9F1E-1C1C0BFD6C2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B83B2B4-6B82-4A42-9F1E-1C1C0BFD6C2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B83B2B4-6B82-4A42-9F1E-1C1C0BFD6C2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B83B2B4-6B82-4A42-9F1E-1C1C0BFD6C2C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65FCDC57-21A8-485D-BD9A-DF93A5673831}
+	EndGlobalSection
+EndGlobal
